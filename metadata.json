@@ -1,0 +1,6 @@
+{
+  "name": "Northstar",
+  "description": "A personal AI career companion that learns how a student works, maps their skills and milestones, and adapts guidance toward their career goal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
